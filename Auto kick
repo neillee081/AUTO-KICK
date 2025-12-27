@@ -1,0 +1,8 @@
+local Players = game:GetService("Players")
+
+local function kickPlayer()
+    local player = game.Players.LocalPlayer
+    Players:KickPlayer(player.UserId, "You have been kicked from the game.")
+end
+
+kickPlayer()
